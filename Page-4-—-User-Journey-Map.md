@@ -1,4 +1,5 @@
 <h3>Scenario: Maria Uses the Health Companion App</h3>
+
 | Stage           | Action                   | Emotion          | Pain Point                      | Opportunity                      |
 |-----------------|--------------------------|------------------|----------------------------------|----------------------------------|
 | Discover        | Downloads app            | Hopeful          | Concern about complexity         | Clear onboarding flow            |
