@@ -7,7 +7,7 @@
 </li><li><p>Appointment Scheduler</p><ul><li><p>Calendar View</p></li><li><p>Add Appointment</p></li><li><p>Doctor Details</p>
 <img width="434" height="853" alt="image" src="https://github.com/user-attachments/assets/fd4452d2-777f-4cda-9fb3-c7613ad4620d" /> </li></ul></li><li><p>Messages Screen</p><ul><li><p>Secure Chat with Provider</p>
 <img width="431" height="843" alt="image" src="https://github.com/user-attachments/assets/78c80b67-48b3-4dd9-aca1-fbe68c80d219" />
-</li></ul></li></ol><p>Wireframes focus on:</p><ul><li><p>Simplicity</p></li><li><p>Clear call-to-action buttons</p></li><li><p>Large tap targets</p></li><li><p>Minimal text</p></li></ul><hr><h2>Prototype</h2><p>Created using Figma.</p><p>The clickable prototype demonstrates:</p><ul><li><p>Onboarding flow</p></li><li><p>Adding medication</p></li><li><p>Receiving reminder</p></li><li><p>Logging medication</p></li><li><p>Scheduling appointment</p></li></ul>
+</li></ul></li></ol><p>Wireframes focus on:</p><ul><li><p>Simplicity</p></li><li><p>Clear call-to-action buttons</p></li><li><p>Large tap targets</p></li><li><p>Minimal text</p></li></ul><hr><h2>Prototype</h2><p>Created using Figma.</p><p>The clickable prototype demonstrates:</p><ul><li><p>Viewing homepage</p></li><li><p>Receiving reminder</p></li><li><p>Skipping/Updating medication</p></li><li><p>Scheduling appointment</p></li></ul>
 
 
 https://github.com/user-attachments/assets/27de747e-43bd-49ce-8a87-f75da446ad3d
