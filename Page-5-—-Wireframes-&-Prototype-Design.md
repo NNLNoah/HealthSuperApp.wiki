@@ -1,4 +1,4 @@
-<hr><h2>Wireframes (Low-Fidelity)</h2><p>Key Screens Designed:</p><ol><li><p>Home Dashboard</p><ul><li><p>Today’s Medications</p></li><li><p>Next Appointment</p></li><li><p>Quick Log Button</p></li></ul>
+<hr><h2>Wireframes</h2><p>Key Screens Designed:</p><ol><li><p>Home Dashboard</p><ul><li><p>Today’s Medications</p></li><li><p>Next Appointment</p></li><li><p>Quick Log Button</p></li></ul>
 <img width="433" height="847" alt="image" src="https://github.com/user-attachments/assets/768fe86e-3369-4e6d-b805-0592261cb4f9" />
 <img width="435" height="850" alt="image" src="https://github.com/user-attachments/assets/2075664a-a3f6-4f81-871e-b6bb1026ecff" />
 </li><li><p>Medication Reminder Screen</p><ul><li><p>Medication Name</p></li><li><p>Dosage</p></li><li><p>“Taken” Button</p></li><li><p>“Skip” Option</p></li></ul>
