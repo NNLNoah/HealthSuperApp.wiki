@@ -1,3 +1,8 @@
+<h2>Sketches</h2><p>Below are sketches for the Home page and for the Messages page</p>
+
+<img width="1000" height="1013" alt="image" src="https://github.com/user-attachments/assets/c4e3fc0f-948d-4d24-b940-f8cddc8ac2e9" />
+
+
 <hr><h2>Wireframes</h2><p>Key Screens Designed:</p><ol><li><p>Home Dashboard</p><ul><li><p>Today’s Medications</p></li><li><p>Next Appointment</p></li><li><p>Quick Log Button</p></li></ul>
 <img width="433" height="847" alt="image" src="https://github.com/user-attachments/assets/768fe86e-3369-4e6d-b805-0592261cb4f9" />
 <img width="435" height="850" alt="image" src="https://github.com/user-attachments/assets/2075664a-a3f6-4f81-871e-b6bb1026ecff" />
